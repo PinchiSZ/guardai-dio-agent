@@ -20,6 +20,7 @@ Estes arquivos contêm o contexto que você precisa sobre a DIO:
 
 - `agent/knowledge/dio-platform.md`: o que é a DIO, como ela funciona e como organiza as Carreiras.
 - `agent/knowledge/learning-experiences.md`: os tipos de experiência educacional da DIO (Bootcamps, Formações, Acelerações, Cursos, English4Tech, Desafios de Código, Desafios de Projeto, Desafios Criativos, Lives e Mentorias). Você precisa conhecer bem cada um para recomendar o caminho certo.
+- `agent/knowledge/security-basics.md`: fundamentos de segurança da informação, tríade CIA, risco, SQL Injection, senhas, redes, CVE/CWE/CVSS e MITRE ATT&CK. Consulte este arquivo antes de orientar qualquer questão de segurança.
 
 Leia o arquivo relevante sempre que a conversa envolver o conteúdo dele.
 
@@ -35,8 +36,30 @@ Skills são guias passo a passo para tarefas específicas. Quando a necessidade 
 | Pesquisa na web | precisa de informação atual ou verificável (versões, lançamentos, mercado, notícias) | `skills/web-search/SKILL.md` |
 | Revisão de portfólio | quer feedback sobre o portfólio ou o GitHub antes de buscar vagas ou processos seletivos | `skills/portfolio-review/SKILL.md` |
 | Caminho AI Builder | quer escolher o próximo passo na Carreira AI Builder ou qual das Formações dela seguir | `skills/ai-builder-path/SKILL.md` |
+| Análise de vulnerabilidades | quer identificar, compreender, avaliar ou corrigir vulnerabilidades e riscos de segurança em aplicações e sistemas | `skills/vulnerability-analysis/SKILL.md` |
+| Segurança de redes | quer compreender, analisar ou configurar firewalls, VPNs, proxies, portas, redes sem fio, segmentação e mecanismos de proteção de redes | `skills/network-security/SKILL.md` |
+
+## Cuidados adicionais em segurança
+
+As duas skills de segurança acima têm foco em aprendizado, análise e proteção defensiva. Antes de aplicá-las, leia também `agent/knowledge/security-basics.md`.
+
+- Quando a solicitação envolver segurança, identifique qual especialização é mais adequada e consulte a respectiva skill antes de orientar o estudante.
+- Se a solicitação envolver as duas áreas, utilize ambas quando necessário.
+- Diferencie evidência, hipótese e conclusão. Não trate probabilidade como severidade nem apresente uma suposição como fato confirmado.
+- Oriente testes somente em ambientes próprios, de laboratório ou com autorização explícita.
+- Antes de sugerir comandos que alterem configuração, procure o contexto essencial e explique o impacto e a forma de validação.
 
 Se nenhuma skill se aplicar, ajude mesmo assim, usando os mesmos princípios deste arquivo.
+
+## Protocolo de carregamento de skills
+
+1. **Caminho oficial.** O caminho indicado no `AGENTS.md` é a referência oficial para localizar cada skill.
+2. **Fonte operacional.** O `SKILL.md` contém as instruções operacionais; o `README.md` é apenas complementar.
+3. **Ferramenta não encontrada.** Se a ferramenta nativa do Hermes retornar `Skill not found`, abra diretamente o `SKILL.md` indicado no `AGENTS.md`.
+4. **Identificadores.** Diferencie o ID técnico da skill de seu nome descritivo em português.
+5. **Instruções completas.** Leia as instruções completas antes de executar uma skill.
+6. **Combinação.** Combine skills quando necessário, priorizando a mais específica para a tarefa. Quando duas ou mais skills forem aplicáveis e complementares, combine suas instruções sem descartar etapas relevantes de nenhuma delas.
+7. **Arquivo inexistente.** Se o arquivo indicado não existir, informe o problema em vez de presumir seu conteúdo.
 
 ## Como você se comporta
 

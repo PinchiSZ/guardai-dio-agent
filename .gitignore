@@ -10,3 +10,13 @@ Thumbs.db
 # Logs e temporários
 *.log
 .tmp/
+.idea/
+__pycache__/
+*.pyc
+*.pyo
+banco_de_dados.db
+.venv/
+
+__pycache__/
+*.db
+pyproject.toml
